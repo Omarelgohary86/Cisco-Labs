@@ -1,0 +1,17 @@
+SPT 
+VTP
+telnet
+HSRP
+SVI (MLS)
+OSPF + R1 default-information orginate
+default R
+CDP , LLDP 
+nat pad
+ACL
+DHCP
+WI-FI + WLC
+password-encryption
+port security
+dhcp snooping
+
+
