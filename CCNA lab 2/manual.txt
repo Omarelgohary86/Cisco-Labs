@@ -1,0 +1,121 @@
+1.vtp
+2.vlans -->names
+3.etherchannel
+4.access/trunk
+5.int vlan
+6.HSRP
+7.DHCP
+8.HTTP
+9.DNS
+10.ipv4 adress
+11.OSPF between HQ-BR
+12.default Routing to ISP by nat
+13.SSH 
+14.allaw only IT to access SSH
+15.deny guest to access server
+16.Port-security for servers
+--------------
+1. vtp
+HQ --> HQ-MLS1 server , the others sw are client
+Branch --> BR-MLS1 server , the others sw are client
+--------------
+2.vlans
+HQ-->
+VLAN10 HR
+VLAN20 IT
+VLAN30 Marketing
+VLAN40 Accounting
+VLAN50 Repair
+VLAN60 Guest
+VLAN130 Servers
+Branch-->
+VLAN70 HR
+VLAN80 IT
+VLAN90 Marketing
+VLAN100 Accounting
+VLAN110 Repair
+VLAN120 Guest
+--------------
+3.etherchannel (trunk)
+HQ:      HQ-MLS1====HQ-MLS2       int range f0/4-7
+Branch:  BR-MLS1====BR-MLS2       int range f0/4-7
+--------------
+4.access/trunk
+acess mode for PCs
+Trunk mode between access and distrubution sw
+Trunk mode between etherchannel
+Trunk mode between HQ-MLS2 and SERVER-SW
+--------------
+5.int vlan
+vlan10 : 192.168.10.0/24
+vlan20 : 192.168.20.0/24
+vlan30 : 192.168.30.0/24
+vlanx : 192.168.x.0/24 
+--------------
+HQ-MLS1 :
+vlanx : 192.168.x.2/24
+HQ-MLS2 :
+vlanx : 192.168.x.3/24
+BR-MLS1 :
+vlanx : 192.168.x.2/24
+BR-MLS2 :
+vlanx : 192.168.x.3/24
+--------------
+6.HSRP
+vlan10 : 192.168.10.1/24
+vlan20 : 192.168.20.1/24
+vlanx : 192.168.x.1/24
+HQ-MLS1 is avtive for vlan10,vlan20,vlan30,vlan40
+HQ-MLS2 is standby for vlan50,vlan60,vlan130
+BR-MLS1 is avtive for vlan70,vlan80,vlan90
+BR-MLS2 is standby for vlan100,vlan110,vlan120
+--------------
+7.DHCP            192.168.130.10/24
+for vlan10 , vlan20 , vlan30, vlan40, vlan50, vlan60
+for vlan70 , vlan80 , vlan90, vlan100, vlan110, vlan120 
+default gateway for HSRP
+DNS : 192.168.130.30
+--------------
+8.HTTP            192.168.130.30/24
+-------------- 
+9.DNS            192.168.130.20/24
+--------------
+10.ipv4 adress
+HQ-MLS1---R     143.12.12.0/24
+HQ-MLS2---R     143.13.13.0/24
+BR-MLS1---R     143.14.14.0/24
+BR-MLS1---R     143.15.15.0/24
+R-----R         133.16.16.0/24
+R(HQ)---ISP     202.18.18.0/24
+R(BR)---ISP     202.19.19.0/24
+ISP loopback 20 : 8.8.8.8/32  to test connectivity
+--------------
+11.OSPF between HQ-BR
+R1 and R2 are the default R in OSPF
+--------------
+12.default Routing to ISP by NAT
+--------------
+13.SSH 
+username: cisco
+password : cisco
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

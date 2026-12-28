@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Smartlink</title>
+</head>
+<body bgcolor="#EEF4F7" text="#1F2933">
+<center>
+
+<table width="100%" border="0" cellpadding="24" cellspacing="0" bgcolor="#102A43">
+<tr><td align="center">
+<font face="Arial" color="#FFFFFF" size="7"><b>Smartlink</b></font><br>
+<font face="Arial" color="#F2A900" size="4">Connecting every branch of your business</font>
+</td></tr>
+</table>
+
+<br>
+
+<table width="90%" border="0" cellpadding="16" cellspacing="0" bgcolor="#FFFFFF">
+<tr><td align="center">
+<font face="Arial" color="#102A43" size="5"><b>Welcome to our company</b></font>
+<p><font face="Arial" size="3">We design, build and support secure networks for businesses, from a single office to many branches.</font></p>
+</td></tr>
+</table>
+
+<br>
+<font face="Arial" color="#102A43" size="5"><b>Our services</b></font>
+
+<table width="92%" border="0" cellpadding="14" cellspacing="8">
+<tr>
+<td width="33%" align="center" valign="top" bgcolor="#0F6E7C">
+<font face="Arial" color="#FFFFFF" size="4"><b>Network Design</b></font>
+<p><font face="Arial" color="#FFFFFF" size="3">VLANs, routing and backup links planned around your company.</font></p>
+</td>
+<td width="33%" align="center" valign="top" bgcolor="#0F6E7C">
+<font face="Arial" color="#FFFFFF" size="4"><b>Security</b></font>
+<p><font face="Arial" color="#FFFFFF" size="3">Access control and safe internet connections for your teams.</font></p>
+</td>
+<td width="33%" align="center" valign="top" bgcolor="#0F6E7C">
+<font face="Arial" color="#FFFFFF" size="4"><b>Support</b></font>
+<p><font face="Arial" color="#FFFFFF" size="3">Monitoring and troubleshooting that keep every branch online.</font></p>
+</td>
+</tr>
+</table>
+
+<br>
+<font face="Arial" color="#102A43" size="5"><b>Contact us</b></font>
+<br><br>
+
+<table width="90%" border="1" cellpadding="10" cellspacing="0" bgcolor="#FFFFFF">
+<tr bgcolor="#F2A900">
+<th><font face="Arial">Department</font></th>
+<th><font face="Arial">Email</font></th>
+<th><font face="Arial">Extension</font></th>
+</tr>
+<tr align="center">
+<td><font face="Arial">Sales</font></td>
+<td><font face="Arial">sales@smartlink.example.com</font></td>
+<td><font face="Arial">101</font></td>
+</tr>
+<tr align="center">
+<td><font face="Arial">Support</font></td>
+<td><font face="Arial">support@smartlink.example.com</font></td>
+<td><font face="Arial">102</font></td>
+</tr>
+<tr align="center">
+<td><font face="Arial">HR</font></td>
+<td><font face="Arial">hr@smartlink.example.com</font></td>
+<td><font face="Arial">103</font></td>
+</tr>
+</table>
+
+<br>
+
+<table width="100%" border="0" cellpadding="14" cellspacing="0" bgcolor="#102A43">
+<tr><td align="center">
+<font face="Arial" color="#FFFFFF" size="2">If you can read this page, your connection to the web server works.<br>Copyright 2026 Smartlink</font>
+</td></tr>
+</table>
+
+</center>
+</body>
+</html>
